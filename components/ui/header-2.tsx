@@ -76,16 +76,9 @@ export function Header() {
 					</Button>
 				</div>
 				<div className="flex items-center gap-2 md:hidden">
-					<Button 
-						className="bg-black text-white hover:bg-gray-800 transition-all duration-300 text-sm px-3 py-2"
-						onClick={() => setOpen(!open)}
-					>
-						☰
-					</Button>
 					<Button className="bg-black text-white hover:bg-gray-800 transition-all duration-300 text-sm px-3 py-2">
 						Get Started
 					</Button>
-					
 				</div>
 			</nav>
 
